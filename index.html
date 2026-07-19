@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>하경민 - 프로필</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-900 font-sans" style="font-family: 'Noto Sans KR', sans-serif;">
+    <!-- Header Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="header">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+            <div class="flex items-center">
+                <h1 class="text-3xl font-bold text-blue-600">하경민</h1>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="nav-link text-lg text-gray-700 hover:text-blue-600 font-medium transition-colors">소개</a>
+                <a href="#career" class="nav-link text-lg text-gray-700 hover:text-blue-600 font-medium transition-colors">경력</a>
+                <a href="#projects" class="nav-link text-lg text-gray-700 hover:text-blue-600 font-medium transition-colors">프로젝트</a>
+                <a href="#skills" class="nav-link text-lg text-gray-700 hover:text-blue-600 font-medium transition-colors">기술</a>
+                <a href="#contact" class="nav-link text-lg text-gray-700 hover:text-blue-600 font-medium transition-colors">연락처</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden" id="menuBtn">
+                <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white border-t border-gray-200" id="mobileMenu">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#about" class="nav-link block text-lg text-gray-700 hover:text-blue-600 font-medium">소개</a>
+                <a href="#career" class="nav-link block text-lg text-gray-700 hover:text-blue-600 font-medium">경력</a>
+                <a href="#projects" class="nav-link block text-lg text-gray-700 hover:text-blue-600 font-medium">프로젝트</a>
+                <a href="#skills" class="nav-link block text-lg text-gray-700 hover:text-blue-600 font-medium">기술</a>
+                <a href="#contact" class="nav-link block text-lg text-gray-700 hover:text-blue-600 font-medium">연락처</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center bg-white pt-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in-up">
+            <h2 class="text-5xl md:text-7xl font-bold text-gray-900 mb-4">하경민</h2>
+            <p class="text-xl md:text-2xl text-blue-600 font-semibold mb-6">그룹사 운영 (NDS 과장)</p>
+            <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+                SAP Hybris 기반 온라인쇼핑몰 개발/운영<br>
+                <span class="font-semibold text-gray-900">14년 경력</span>
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="#career" class="px-8 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">경력 보기</a>
+                <a href="#contact" class="px-8 py-3 border-2 border-blue-600 text-blue-600 font-semibold rounded-lg hover:bg-blue-50 transition-colors">연락하기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white fade-in-up">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-bold text-gray-900 mb-12 text-center">소개</h3>
+
+            <div class="mb-12">
+                <h4 class="text-2xl font-bold text-blue-600 mb-4">현재 역할</h4>
+                <p class="text-lg text-gray-700 mb-6">
+                    <span class="font-semibold">NDS (과장)</span> | 농심 메가마트 온라인쇼핑몰 개발/운영
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    SAP Hybris Solution 기반의 농심 메가마트 온라인쇼핑몰 플랫폼을 개발하고 운영하고 있습니다.
+                    프론트엔드부터 백엔드, 외부 연계 시스템까지 전체 시스템을 관리하며, 고객 경험과 운영 효율성을 동시에 추구합니다.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="text-2xl font-bold text-blue-600 mb-6">현재 관리 시스템</h4>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-blue-50/50 p-6 rounded-xl border border-blue-100">
+                        <h5 class="font-bold text-lg text-gray-900 mb-4 flex items-center">
+                            <span class="w-2 h-2 bg-blue-600 rounded-full mr-2"></span>Frontend
+                        </h5>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Hybris Front (온라인쇼핑몰 UI)</li>
+                            <li>• 메가마트몰 모바일 애플리케이션</li>
+                            <li>• 검색엔진 솔루션</li>
+                        </ul>
+                    </div>
+                    <div class="bg-blue-50/50 p-6 rounded-xl border border-blue-100">
+                        <h5 class="font-bold text-lg text-gray-900 mb-4 flex items-center">
+                            <span class="w-2 h-2 bg-blue-600 rounded-full mr-2"></span>BackOffice
+                        </h5>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Hybris (HMC, HAC, CmsCockpit, ProductCockpit)</li>
+                            <li>• 피킹시스템, RES(주문관리시스템)</li>
+                            <li>• 배송기사 모바일웹, 모바일 대용량 Push 시스템</li>
+                            <li>• 외부 I/F 시스템</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Section -->
+    <section id="career" class="py-20 bg-gray-50 fade-in-up">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-bold text-gray-900 mb-12 text-center">경력</h3>
+
+            <div class="relative">
+                <!-- Timeline -->
+                <div class="space-y-8">
+                    <!-- Career Item 1 -->
+                    <div class="flex gap-6">
+                        <div class="flex flex-col items-center">
+                            <div class="w-4 h-4 bg-blue-600 rounded-full border-4 border-white"></div>
+                            <div class="w-1 h-24 bg-blue-200 mt-2"></div>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl card-shadow flex-1">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">NDS (과장)</h4>
+                            <p class="text-blue-600 font-semibold mb-3">현재</p>
+                            <ul class="text-gray-700 space-y-1">
+                                <li>• 농심 메가마트 온라인쇼핑몰 개발/운영</li>
+                                <li>• SAP Hybris Solution 구축/운영</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Career Item 2 -->
+                    <div class="flex gap-6">
+                        <div class="flex flex-col items-center">
+                            <div class="w-4 h-4 bg-blue-600 rounded-full border-4 border-white"></div>
+                            <div class="w-1 h-24 bg-blue-200 mt-2"></div>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl card-shadow flex-1">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">DKI 테크놀로지 (과장)</h4>
+                            <p class="text-blue-600 font-semibold mb-3">2010.09 ~ 2012.07 (약 2년)</p>
+                            <ul class="text-gray-700 space-y-1">
+                                <li>• 모바일웹, 외부 서비스 인터페이스 개발</li>
+                                <li>• Spring, iBatis 등 프레임워크 사용</li>
+                                <li>• 4개 프로젝트 개발</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Career Item 3 -->
+                    <div class="flex gap-6">
+                        <div class="flex flex-col items-center">
+                            <div class="w-4 h-4 bg-blue-600 rounded-full border-4 border-white"></div>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl card-shadow flex-1">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">시스템위즈 (사원 ~ 대리)</h4>
+                            <p class="text-blue-600 font-semibold mb-3">2007.02 ~ 2010.09 (약 3년 8개월)</p>
+                            <ul class="text-gray-700 space-y-1">
+                                <li>• HRD, LMS, 그룹웨어 개발</li>
+                                <li>• Spring, Struts, iBatis 등 프레임워크 사용</li>
+                                <li>• 9개 프로젝트 개발 및 1개 프로젝트 유지보수</li>
+                                <li>• 지방행정연수원 PL 경험</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white fade-in-up">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-bold text-gray-900 mb-12 text-center">프로젝트</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">메가마트 온라인쇼핑몰 검색엔진 구축</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2017.05 ~ 2017.08</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> NDS → 메가마트</p>
+                        <p><span class="font-semibold">담당:</span> 시스템 간 인터페이스 및 UI 개발</p>
+                        <p><span class="font-semibold">인원:</span> 5명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1.5 rounded-full font-medium border border-blue-200">Hybris</span>
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1.5 rounded-full font-medium border border-blue-200">Java</span>
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1.5 rounded-full font-medium border border-blue-200">JSP</span>
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1.5 rounded-full font-medium border border-blue-200">Oracle</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">메가마트 온라인쇼핑몰 재구축</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2015.04 ~ 2015.10</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> NDS → 메가마트</p>
+                        <p><span class="font-semibold">담당:</span> 모바일 웹 개발</p>
+                        <p><span class="font-semibold">인원:</span> 13명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1.5 rounded-full font-medium border border-blue-200">Hybris</span>
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1.5 rounded-full font-medium border border-blue-200">Java</span>
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1.5 rounded-full font-medium border border-blue-200">JSP</span>
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1.5 rounded-full font-medium border border-blue-200">Oracle</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">olleh 스마트 애비뉴</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2012.01 ~ 2012.06</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> DKI 테크놀로지 → KT</p>
+                        <p><span class="font-semibold">담당:</span> 모바일 웹 개발 및 서버개발</p>
+                        <p><span class="font-semibold">인원:</span> 15명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">SqlLite</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Weblogin</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">olleh 로밍 가이드</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2011.07 ~ 2011.12</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> DKI 테크놀로지 → KT</p>
+                        <p><span class="font-semibold">담당:</span> 모바일 앱 개발 및 서버개발</p>
+                        <p><span class="font-semibold">인원:</span> 7명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">SqlLite</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Weblogin</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">연세대학교 UCAMPUS</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2011.01 ~ 2011.06</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> DKI 테크놀로지 → 연세대학교</p>
+                        <p><span class="font-semibold">담당:</span> 모바일 웹 앱 개발 및 서버개발</p>
+                        <p><span class="font-semibold">인원:</span> 6명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">SqlLite</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Weblogin</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">GAMIS Mobile</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2010.10 ~ 2010.12</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> DKI 테크놀로지 → KGA Asset</p>
+                        <p><span class="font-semibold">담당:</span> 단말과 보험데이터회사와 연동</p>
+                        <p><span class="font-semibold">인원:</span> 3명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">SqlLite</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Weblogin</span>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">시도교육공무원 역량진단시스템</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2010.05 ~ 2010.09</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → 지방행정연수원</p>
+                        <p><span class="font-semibold">담당:</span> 운영자, 사용자 단 개발</p>
+                        <p><span class="font-semibold">인원:</span> 5명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Jeus</span>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">e-Campus 독서통신</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2009.11 ~ 2010.04</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → 멀티캠퍼스</p>
+                        <p><span class="font-semibold">담당:</span> 추가개발 및 유지보수</p>
+                        <p><span class="font-semibold">인원:</span> 4명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Jeus</span>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">삼성SDI 교육시스템</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2009.07 ~ 2009.10</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → 삼성SDI</p>
+                        <p><span class="font-semibold">담당:</span> 운영자, 사용자 단 개발</p>
+                        <p><span class="font-semibold">인원:</span> 6명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Jeus</span>
+                    </div>
+                </div>
+
+                <!-- Project 10 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">삼성전기 교육포탈 시스템 구축</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2008.12 ~ 2009.05</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → 삼성전기</p>
+                        <p><span class="font-semibold">담당:</span> 운영자, 사용자 단 개발</p>
+                        <p><span class="font-semibold">인원:</span> 7명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Jeus</span>
+                    </div>
+                </div>
+
+                <!-- Project 11 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">PSI 포탈 사이트 구축</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2008.02 ~ 2009.01</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → PSI 컨설팅</p>
+                        <p><span class="font-semibold">담당:</span> 운영자, 사용자 단 개발</p>
+                        <p><span class="font-semibold">인원:</span> 8명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Jeus</span>
+                    </div>
+                </div>
+
+                <!-- Project 12 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">SUN training 사이트 구축</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2008.02 ~ 2008.05</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → 한국썬마이크로시스템즈</p>
+                        <p><span class="font-semibold">담당:</span> 운영자, 사용자 단 개발</p>
+                        <p><span class="font-semibold">인원:</span> 4명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Jeus</span>
+                    </div>
+                </div>
+
+                <!-- Project 13 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">SUN CAS 역량진단시스템</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2007.11 ~ 2008.01</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → 한국썬마이크로시스템즈</p>
+                        <p><span class="font-semibold">담당:</span> 운영자, 사용자 단 개발</p>
+                        <p><span class="font-semibold">인원:</span> 4명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Jeus</span>
+                    </div>
+                </div>
+
+                <!-- Project 14 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">리더십 진단시스템</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2007.11 ~ 2007.12</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → GS칼텍스</p>
+                        <p><span class="font-semibold">담당:</span> FLEX 통계 지원</p>
+                        <p><span class="font-semibold">인원:</span> 4명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Flex</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                    </div>
+                </div>
+
+                <!-- Project 15 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">웅진그룹 통합 HRD</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2007.07 ~ 2007.10</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → 웅진그룹</p>
+                        <p><span class="font-semibold">담당:</span> 운영자, 사용자 단 개발</p>
+                        <p><span class="font-semibold">인원:</span> 5명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Flex</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                    </div>
+                </div>
+
+                <!-- Project 16 -->
+                <div class="bg-white border border-gray-100 rounded-xl p-6 card-shadow">
+                    <h4 class="text-lg font-black text-gray-900 mb-3 leading-tight">e-Campus 독서통신</h4>
+                    <p class="text-sm text-blue-600 font-semibold mb-3">2007.02 ~ 2007.06</p>
+                    <div class="space-y-2 text-sm text-gray-700 mb-4">
+                        <p><span class="font-semibold">회사:</span> 시스템위즈 → 삼성SDS멀티캠퍼스</p>
+                        <p><span class="font-semibold">담당:</span> 운영자, 사용자 단 개발</p>
+                        <p><span class="font-semibold">인원:</span> 6명</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JSP</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Flex</span>
+                        <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Oracle</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50 fade-in-up">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-bold text-gray-900 mb-12 text-center">기술 스택</h3>
+
+            <div class="space-y-8">
+                <!-- Core Skills -->
+                <div>
+                    <h4 class="text-2xl font-bold text-blue-600 mb-4">핵심 기술</h4>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold">HTML</span>
+                        <span class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold">CSS</span>
+                        <span class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div>
+                    <h4 class="text-2xl font-bold text-blue-600 mb-4">백엔드</h4>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Java</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">JSP</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Spring</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Struts</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">iBatis</span>
+                    </div>
+                </div>
+
+                <!-- Frontend Frameworks -->
+                <div>
+                    <h4 class="text-2xl font-bold text-blue-600 mb-4">프론트엔드 프레임워크</h4>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Hybris Front</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Flex</span>
+                    </div>
+                </div>
+
+                <!-- Enterprise Solutions -->
+                <div>
+                    <h4 class="text-2xl font-bold text-blue-600 mb-4">엔터프라이즈 솔루션</h4>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">SAP Hybris</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Hybris HMC</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Hybris HAC</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">CmsCockpit</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">ProductCockpit</span>
+                    </div>
+                </div>
+
+                <!-- Database & Server -->
+                <div>
+                    <h4 class="text-2xl font-bold text-blue-600 mb-4">데이터베이스 & 서버</h4>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Oracle</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">SqlLite</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Tomcat</span>
+                        <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-semibold border border-blue-200">Jeus</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white fade-in-up">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-4xl font-bold text-gray-900 mb-8">연락처</h3>
+
+            <div class="bg-blue-50/50 p-8 rounded-xl max-w-2xl mx-auto border border-blue-100">
+                <p class="text-gray-700 mb-6">언제든지 연락해주세요. 새로운 기회와 협업을 기대합니다.</p>
+
+                <div class="space-y-4">
+                    <p class="text-lg text-gray-900">
+                        <span class="font-semibold">이메일:</span>
+                        <a href="mailto:sunsunholic@gmail.com" class="text-blue-600 hover:text-blue-700 font-semibold">
+                            sunsunholic@gmail.com
+                        </a>
+                    </p>
+                    <button id="copyEmailBtn" class="mt-4 px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors hover:shadow-md">
+                        이메일 주소 복사
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2024 하경민. All rights reserved.</p>
+                <button id="scrollTopBtn" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">
+                    ↑ 맨 위로
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+/* Custom Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Stagger animation for elements */
+.fade-in-up:nth-child(1) { animation-delay: 0.1s; }
+.fade-in-up:nth-child(2) { animation-delay: 0.2s; }
+.fade-in-up:nth-child(3) { animation-delay: 0.3s; }
+.fade-in-up:nth-child(4) { animation-delay: 0.4s; }
+.fade-in-up:nth-child(5) { animation-delay: 0.5s; }
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header styles */
+#header {
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+#header.scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1d4ed8;
+}
+
+/* Smooth transitions */
+a {
+  transition: all 0.3s ease;
+}
+
+/* Section scroll animation */
+section {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+section:first-of-type {
+  animation-delay: 0s;
+}
+
+/* Hover effects for project cards */
+.hover\:-translate-y-1:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Mobile menu transition */
+#mobileMenu {
+  transition: all 0.3s ease;
+}
+
+/* Button transitions */
+button {
+  transition: all 0.3s ease;
+}
+
+/* Active nav link highlight */
+.nav-link.active {
+  color: #2563eb;
+  font-weight: 600;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 2px;
+}
+
+/* Fade in sections on scroll */
+.fade-in-up-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-up-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Card shadow effects */
+.card-shadow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card-shadow:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Strong card shadow for projects */
+.card-shadow-strong {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.card-shadow-strong:hover {
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.15);
+}
+
+/* Subtle divider line */
+.divider-line {
+  border-top: 2px solid #e5e7eb;
+  margin: 1rem 0;
+}
+
+/* Point accent color (red) */
+.accent-red {
+  color: #dc2626;
+}
+
+.accent-red-bg {
+  background-color: #fef2f2;
+  color: #dc2626;
+}
